@@ -106,9 +106,9 @@
     <link href="http://mzengblog.github.io/2024/02/09/hello-world/"/>
     <id>http://mzengblog.github.io/2024/02/09/hello-world/</id>
     <published>2024-02-08T16:00:00.000Z</published>
-    <updated>2026-09-21T01:21:05.153Z</updated>
+    <updated>2026-12-02T08:07:25.515Z</updated>
     
-    <content type="html"><![CDATA[<p>博客项目文件的创建时间停留在2024年2月，今天是2025年的3月15日，时隔一年多，这个博客项目算是正式开始了。</p><span id="more"></span><p>过去一年，无意间浏览了许多独立博客的帖子，感受到了朴实文字的力量，因此考虑建立一个博客来记录自己的生活体验。</p><p>希望自己能坚持下去。</p><ul><li>博客维护记录<ul><li>基于 <code>githubPages</code> 和 <code>hexo</code> 框架部署了博客。简洁至上，采用 <code>apollo</code> 主题并对背景色做了修改。</li><li>嵌入 <code>valine</code> 评论系统，参考了<a href="https://blog.yocoh.cn/2020/06/19/addcomments/">这篇文章</a>。</li></ul></li></ul>]]></content>
+    <content type="html"><![CDATA[<p>博客项目文件的创建时间停留在2024年2月，今天是2025年的3月15日，时隔一年多，这个博客项目算是正式开始了。</p><span id="more"></span><p>过去一年，无意间浏览了许多独立博客的帖子，感受到了朴实文字的力量，因此考虑建立一个博客来记录自己的生活体验。</p><p>希望自己能坚持下去。</p><ul><li>博客维护记录<ul><li>基于 <code>githubPages</code> 和 <code>hexo</code> 框架部署了博客。简洁至上，采用 <code>apollo</code> 主题并对背景色做了修改。</li><li><del>嵌入 <code>valine</code> 评论系统，参考了<a href="https://blog.yocoh.cn/2020/06/19/addcomments/">这篇文章</a>。</del></li><li>改用<code>gisus</code>评论系统，与AI对话完成主题的代码适配。</li></ul></li></ul>]]></content>
     
     
     <summary type="html">&lt;p&gt;博客项目文件的创建时间停留在2024年2月，今天是2025年的3月15日，时隔一年多，这个博客项目算是正式开始了。&lt;/p&gt;</summary>

@@ -809,9 +809,17 @@ pre .xml .cdata {
     background-color: #22bd77
 }
 
-.ds-thread,
-#disqus_thread {
-    margin-bottom: 2em
+.giscus-container{
+    margin: 3em 0 1em;
+    padding-top: 1.6em;
+    border-top: 1px solid #e2ded4;
+    min-height: 200px;
+}
+
+.giscus-container iframe.giscus-frame{
+    width: 100%;
+    border: 0;
+    display: block
 }
 
 main.container {
